@@ -3,3 +3,4 @@ pandas
 pypdf
 requests
 openpyxl
+reportlab
